@@ -1,0 +1,159 @@
+<!--consumo -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Consumption | AguAlert</title>
+    <link rel="icon" href="images/Agualert_simbolo.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="top-bar" id="top">
+        Water Protection Technology in Aguascalientes | Support: <a href="tel:+524495022595">+52 449 502 2595</a>
+    </div>
+
+    <div class="header">
+        <div class="container">
+            <div class="brand">
+                <a href="index.html"><img src="images/logo.jpg" alt="AguAlert Logo"></a>
+                <span>AguAlert</span>
+            </div>
+            <div class="menu">
+                <a href="index.html">Home</a>
+                <a href="consumo.html" class="active">My Consumption</a>
+                <a href="nosotros.html">About Us</a>
+                <a href="contacto.html">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-title">
+        <div class="container">
+            <h1>Consumption History & Average</h1>
+            <p>Comparison of your recent readings against your regular historical average</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="container">
+
+            <p>Check your household behavior. Your <strong>monthly historical average</strong> is <strong>340 L/day</strong>. You can skip directly to the <a href="#tabla-registros">detailed records table</a> to review exact dates.</p>
+
+            <div class="row">
+                <div class="card">
+                    <h3>Historical Average</h3>
+                    <p><strong>340 Liters / day</strong></p>
+                    <p><small>Calculated based on the last 30 days of normal activity.</small></p>
+                </div>
+                <div class="card">
+                    <h3>Yesterday's Usage</h3>
+                    <p><strong>510 Liters / day</strong></p>
+                    <p><small>Variation: +170 L over average (<mark>Alert</mark>).</small></p>
+                </div>
+                <div class="card last">
+                    <h3>Savings Goal</h3>
+                    <p><strong>300 Liters / day</strong></p>
+                    <p><small>Suggested target to reduce your next bill by 12%.</small></p>
+                </div>
+            </div>
+
+            <h2 class="section-heading">Comparative Chart (Last 5 Days)</h2>
+            <div class="chart-box">
+                <div class="bar-row">
+                    <span class="bar-label">Mon 23 Nov - Normal Consumption</span>
+                    <div class="bar-track">
+                        <div class="bar-fill w-65">330 Liters</div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Tue 24 Nov - Normal Consumption</span>
+                    <div class="bar-track">
+                        <div class="bar-fill w-68">345 Liters</div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Wed 25 Nov - Low Consumption</span>
+                    <div class="bar-track">
+                        <div class="bar-fill w-62">315 Liters</div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Thu 26 Nov - Unusual Consumption! (+50% over average)</span>
+                    <div class="bar-track">
+                        <div class="bar-fill bar-alert w-95">510 Liters (Alert)</div>
+                    </div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">Historical Reference Average</span>
+                    <div class="bar-track">
+                        <div class="bar-fill w-70">340 Liters (Baseline)</div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-heading" id="tabla-registros">Registered Readings Log</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Meter Reading (m<sup>3</sup>)</th>
+                        <th>Daily Consumption</th>
+                        <th>Vs. Average (340 L)</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>26/11/2026</td>
+                        <td>142.85 m<sup>3</sup></td>
+                        <td>510 Liters</td>
+                        <td>+170 Liters</td>
+                        <td><span class="status-high">High Alert</span></td>
+                    </tr>
+                    <tr>
+                        <td>25/11/2026</td>
+                        <td>142.34 m<sup>3</sup></td>
+                        <td>315 Liters</td>
+                        <td>-25 Liters</td>
+                        <td><span class="status-ok">Normal</span></td>
+                    </tr>
+                    <tr>
+                        <td>24/11/2026</td>
+                        <td>142.02 m<sup>3</sup></td>
+                        <td>345 Liters</td>
+                        <td>+5 Liters</td>
+                        <td><span class="status-ok">Normal</span></td>
+                    </tr>
+                    <tr>
+                        <td>23/11/2026</td>
+                        <td>141.68 m<sup>3</sup></td>
+                        <td>330 Liters</td>
+                        <td>-10 Liters</td>
+                        <td><span class="status-ok">Normal</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="box">
+                <h3>Steps to interpret an alert</h3>
+                <ol class="clean-list">
+                    <li>Verify that no garden hose or sink faucet is left dripping.</li>
+                    <li>Check the water tank or cistern float valve to prevent overflowing.</li>
+                    <li>If consumption remains high for 2 consecutive days, contact technical support.</li>
+                </ol>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <p>&copy; 2026 AguAlert - Integrative Project TDSM3C | HidroTech Soluciones</p>
+            <p><a href="#top">Back to top</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
